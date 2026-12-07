@@ -5,11 +5,8 @@
 
 <p align="left"> <a href="https://twitter.com/hsit18" target="blank"><img src="https://img.shields.io/twitter/follow/hsit18?logo=twitter&style=for-the-badge" alt="hsit18" /></a> </p>
 
-- 🌱 I’m currently learning **Spring Boot**
-
 - 💬 Ask me about **NodeJS, ReactJS, HTML CSS, JavaScript, Typescript, NextJS**
 
-- 📫 How to reach me **hsit18@gmail.com**
 
 
 <h3 align="left">Connect with me:</h3>
